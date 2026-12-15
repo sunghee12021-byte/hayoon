@@ -1,0 +1,1 @@
+document.getElementById('subscribe-form')?.addEventListener('submit',e=>{e.preventDefault();const msg=document.getElementById('form-message');msg.textContent='구독 폼 디자인 확인용입니다. 실제 구독 신청은 아직 전송되지 않았습니다.';});
